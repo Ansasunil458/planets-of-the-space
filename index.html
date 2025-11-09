@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Planets of the Space</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #fff;
+    }
+    .flexbox-page {
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    }
+
+    .navbar {
+      background: linear-gradient(to right, #1e3c72, #2a5298);
+      padding: 15px;
+    }
+
+    .navbar ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 30px;
+    }
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .floating-image {
+      float: right;
+      width: 200px;
+      margin: 20px;
+      border-radius: 10px;
+    }
+
+    .flex-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+      padding: 20px;
+    }
+    .flex-container > div {
+      background-color: #f1f1f1;
+      color: #333;
+      padding: 20px;
+      margin: 10px;
+      flex-basis: 300px;
+      flex-grow: 1;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+    }
+
+    .fade-in {
+      animation: fadeIn 2s ease-in-out forwards;
+      opacity: 0;
+      padding: 20px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="flexbox-page">
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="space.html">Space</a></li>
+    </ul>
+  </nav>
+
+  <header class="fade-in">
+    <h1>Planets of the Space</h1>
+    <p>Our solar system contains eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune. These planets are categorized as four inner, rocky "terrestrial" planets (Mercury, Venus, Earth, and Mars) and four outer gas and ice giants (Jupiter, Saturn, Uranus, and Neptune). Other bodies, like Pluto, are classified as dwarf planets, not planets.</p>
+  </header>
+
+  <img src="solar_system.jpg" class="floating-image" alt="Solar System" />
+
+  <div class="flex-container">
+    <div>
+      <h2>Mercury</h2>
+      <p>Mercury is the planet nearest to the Sun, and the smallest planet in our solar system.</p>
+    </div>
+
+    <div>
+      <h2>Venus</h2>
+      <p>Venus is the second planet from the Sun, and the sixth largest planet.</p>
+    </div>
+   
+    <div>
+      <h2>Earth</h2>
+      <p>Earth – our home planet – is the third planet from the Sun, and the fifth largest planet.</p>
+    </div>
+
+    <div>
+      <h2>Mars</h2>
+      <p>Mars is the fourth planet from the Sun, and the seventh largest planet.</p>
+    </div>
+
+    <div>
+      <h2>Jupiter</h2>
+      <p>Jupiter is the fifth planet from the Sun, and the largest planet in our solar system.</p>
+    </div>
+
+    <div>
+      <h2>Saturn</h2>
+      <p>Saturn is the sixth planet from the Sun, the second largest planet in our solar system.</p>
+    </div>
+
+    <div>
+      <h2>Uranus</h2>
+      <p>Uranus is the seventh planet from the Sun, and the third largest planet in our solar system.</p>
+    </div>
+    
+    <div>
+      <h2>Neptune</h2>
+      <p>Neptune is the eighth and most distant planet in our solar system. It's the fourth largest planet.</p>
+    </div>
+  </div>
+
+</body>
+</html>

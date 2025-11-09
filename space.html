@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Types of Planets</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .grid-page {
+      background: radial-gradient(circle at center, #ffefba, #ffffff);
+      color: #333;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .grid-page .navbar {
+      background: linear-gradient(to right, #ee9ca7, #ffdde1);
+      padding: 15px;
+    }
+
+    .grid-page .navbar ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .grid-page .navbar a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    .grid-page .floating-image {
+      float: left;
+      width: 200px;
+      margin: 20px;
+      border-radius: 10px;
+    }
+
+    .grid-page .grid-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: auto;
+      gap: 20px;
+      padding: 20px;
+      justify-content: center;
+      align-content: start;
+    }
+
+    .grid-page .grid-item {
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 1px 1px 5px rgba(0,0,0,0.1);
+    }
+
+    .grid-page .fade-in {
+      animation: fadeIn 2s ease forwards;
+      opacity: 0;
+      padding: 20px;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body class="grid-page">
+  
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="space.html">Space</a></li>
+    </ul>
+  </nav>
+
+  <header class="fade-in">
+    <h1>Types of Planets in Our Solar System</h1>
+    <p>Planets in our solar system are classified into different categories based on their composition, size, and characteristics. Understanding these classifications helps us appreciate the diversity of worlds in our cosmic neighborhood.</p>
+  </header>
+
+  <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/astro/exo-explore/internal_resources/1754/Line-up_of_terrestrial_planets.jpeg?w=1600&h=900&fit=clip&crop=faces%2Cfocalpoint" class="floating-image" alt="Terrestrial Planets" />
+  <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/astro/exo-explore/internal_resources/1329/51_Peg_Infographic.jpeg?w=1000&h=1242&fit=clip&crop=faces%2Cfocalpoint" class="floating-image" alt="Gas Giants" />
+  <img src="https://science.nasa.gov/wp-content/uploads/2024/05/webb-stsci-01hhfp5g5bxsc5m7dx6dg9yxmb.png" class="floating-image" alt="Ice Giants" />
+
+  <div class="grid-container">
+    <section class="grid-item terrestrial">
+      <h2>Terrestrial Planets</h2>
+      <p>Terrestrial planets are rocky worlds with solid surfaces. In our solar system, Mercury, Venus, Earth, and Mars are terrestrial planets. They have metal cores, rocky mantles, and solid surfaces shaped by volcanoes, impacts, and weathering.</p>
+    </section>
+
+    <section class="grid-item gas-giants">
+      <h2>Gas Giants</h2>
+      <p>Gas giants are massive planets composed primarily of hydrogen and helium. Jupiter and Saturn are our solar system's gas giants. These planets have no solid surface and are characterized by their enormous size, strong winds, and spectacular ring systems.</p>
+    </section>
+
+    <section class="grid-item ice-giants">
+      <h2>Ice Giants</h2>
+      <p>Ice giants contain water, methane, and ammonia in their interiors. Uranus and Neptune belong to this category. Despite being called "ice" giants, these materials exist in hot, dense fluid states deep within the planets, not as frozen ice.</p>
+    </section>
+  </div>
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="space.html">Space</a></li>
+    </ul>
+  </nav>
+
+</body>
+</html>
